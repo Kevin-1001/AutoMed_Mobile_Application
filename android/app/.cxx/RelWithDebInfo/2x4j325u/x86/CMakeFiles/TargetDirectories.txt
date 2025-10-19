@@ -1,0 +1,2 @@
+D:/Finalproject/Versabot/login_system/android/app/.cxx/RelWithDebInfo/2x4j325u/x86/CMakeFiles/edit_cache.dir
+D:/Finalproject/Versabot/login_system/android/app/.cxx/RelWithDebInfo/2x4j325u/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/home/sree234/Versabot/login_system/android/app/.cxx/RelWithDebInfo/615i5l4t/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/sree234/Versabot/login_system/android/app/.cxx/RelWithDebInfo/615i5l4t/armeabi-v7a/CMakeFiles/rebuild_cache.dir

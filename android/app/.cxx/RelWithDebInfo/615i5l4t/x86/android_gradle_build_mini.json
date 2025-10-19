@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/home/sree234/App/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/usr/bin/ninja",
+      "-C",
+      "/home/sree234/Versabot/login_system/android/app/.cxx/RelWithDebInfo/615i5l4t/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/usr/bin/ninja",
+    "-C",
+    "/home/sree234/Versabot/login_system/android/app/.cxx/RelWithDebInfo/615i5l4t/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

@@ -1,0 +1,58 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+    id "com.google.gms.google-services" // Ensure Google Services plugin is applied
+}
+
+android {
+    namespace = "com.example.login_system" // Update to match your desired package name
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+    
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+        freeCompilerArgs += ["-Xlint:deprecation"]
+    }
+
+    defaultConfig {
+        applicationId = "com.example.login_system" // Ensure this matches your Firebase project
+        minSdk = 23 // Minimum supported Android version
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    buildTypes {
+        release {
+            // Uncomment if you have a release signing configuration
+            // signingConfig = signingConfigs.release
+
+            // Enable code shrinking, obfuscation, and resource optimization for release builds
+            shrinkResources true
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    // Firebase platform BOM to manage dependency versions
+    implementation platform('com.google.firebase:firebase-bom:33.4.0')
+    implementation 'com.google.firebase:firebase-analytics' // Firebase Analytics
+    implementation 'com.google.firebase:firebase-auth'      // Firebase Authentication
+    implementation 'com.google.firebase:firebase-firestore' // Firestore (if used)
+}

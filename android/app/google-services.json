@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024126979867",
+    "project_id": "versabotapp",
+    "storage_bucket": "versabotapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024126979867:android:83b7473859c596aac40dbe",
+        "android_client_info": {
+          "package_name": "com.example.login_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGWvd7aoUpls6yj6y6T935lmES5dY_Rng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

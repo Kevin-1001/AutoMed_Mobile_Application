@@ -1,0 +1,61 @@
+name: login_system
+description: A new Flutter project.
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev.
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.10.0
+  firebase_auth: ^5.4.0
+  cloud_firestore: ^5.6.1
+  fluttertoast: ^8.2.8
+  flutter_neumorphic: ^3.2.0
+  image_picker: ^1.1.2
+  mailer: ^6.4.1
+  firebase_storage: ^12.4.0
+  web_socket_channel: ^3.0.2
+  webview_flutter: ^4.4.0
+  webview_flutter_android: ^4.3.2  # Force a compatible version
+  flutter_screenutil: ^5.9.3
+  http: ^1.3.0
+  image_cropper: ^9.0.0
+  flutter_native_splash: ^2.4.5
+  flutter_local_notifications: ^18.0.1
+  flutter_background: ^1.3.0+1
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/phone/logo.png"  # ✅ Corrected indentation
+
+flutter_native_splash:
+  background_image: assets/images/background_img.jpg
+  image: assets/phone/splashscreen.jpg # Your logo/image
+  android: true
+  ios: true
+  fullscreen: true
+  android_12:
+    background_image: assets/images/background_img.jpg
+    image: assets/phone/splashscreen.jpg
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/versabot_one.png
+    - assets/images/manual.png
+    - assets/images/map.png
+    - assets/images/wifi.png
+    - assets/images/background_img.jpg

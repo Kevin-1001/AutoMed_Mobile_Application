@@ -1,0 +1,1 @@
+/home/sree234/Versabot/login_system/build/app/intermediates/cxx/Debug/582k6721/obj/x86_64
